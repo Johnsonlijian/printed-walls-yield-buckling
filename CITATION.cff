@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: Please cite the versioned record for this study.
+title: Yield and buckling of 3D-printed concrete walls under spatially correlated
+  material variation
+type: dataset
+version: 1.0.0
+authors:
+- given-names: Lijian
+  family-names: Ren
+  orcid: https://orcid.org/0000-0003-1629-4368
+  affiliation: Inner Mongolia University of Technology
+doi: 10.5281/zenodo.25643675
+repository-code: https://github.com/Johnsonlijian/printed-walls-yield-buckling
+url: https://doi.org/10.5281/zenodo.25643675
+keywords:
+- 3D concrete printing
+- buckling
+- first yield
+- random fields
+- buildability

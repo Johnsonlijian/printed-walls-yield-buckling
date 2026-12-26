@@ -1,0 +1,4 @@
+fields,draws_per_setting,series,decreasing_steps,min_pct,max_pct,simultaneous_steps,simultaneous_endpoints
+proportional initial,1024,145,580,3.532592441839799,18.6059421103003,,
+proportional repeat,2048,145,580,3.4610642259669255,18.960043168713227,573,145
+independent,2048,145,580,3.500050819288303,18.85981058116466,579,145
